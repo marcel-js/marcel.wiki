@@ -1,1 +1,3 @@
-Welcome to the marcel wiki!
+Marcel, the friendly static site generator.
+
+* [Documentation](./Documentation)
