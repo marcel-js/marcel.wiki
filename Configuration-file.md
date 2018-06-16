@@ -18,6 +18,7 @@ Option | Default | Description
 ### Folders
 
 Option | Default | Description
+------ | ------- | -----------
 `contentDir` | `content` | 
 `staticDir` | `static` |
 `templatesDir` | `templates` | 
